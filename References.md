@@ -1,4 +1,4 @@
-Inspirations, Research, Age Rating and my USP:
+### Inspirations, Research, Age Rating and my USP: ### 
 
 Figure 1: ConcernedApe (2016) Stardew Valley, Steam. Available at: [https://store.steampowered.com/app/413150/Stardew_Valley/](https://store.steampowered.com/app/413150/Stardew_Valley/)
 
