@@ -1,1 +1,3 @@
 My game is partially inspired by _Stardew Valley_ (ConcernedApe, 2016), particularly the game's dialogue system and overall aesthetic. Stardew Valley has a PEGI rating of 12. Despite no graphic violence, the game does tackle some heavy topics like depression and addiction. My game will not be covering these topics but I do believe that my game would have a similar age rating as the player can be mean to the NPCs, which wouldn't particularly be appropriate for younger players.
+
+I also found inspiration in Telltale's games, especially _The Walking Dead_ (Telltale, 2012), _The Wolf Among Us_ (Telltale, 2013) & _Batman: The Telltale Series_ (Telltale, 2016) for their dialogue systems.
