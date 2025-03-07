@@ -1,3 +1,4 @@
+### Inspirations: ### 
 My game is partially inspired by _Stardew Valley_ (ConcernedApe, 2016), particularly the game's dialogue system and overall aesthetic. Stardew Valley has a PEGI rating of 12. Despite no graphic violence, the game does tackle some heavy topics like depression and addiction. My game will not be covering these topics but I do believe that my game would have a similar age rating as the player can be mean to the NPCs, which wouldn't particularly be appropriate for younger players.
 
 ![image](https://github.com/user-attachments/assets/5cf32880-be68-4172-a110-b88dcd40203e)
@@ -9,4 +10,5 @@ I also found inspiration in Telltale's games, especially _The Walking Dead_ (Tel
 ![image](https://github.com/user-attachments/assets/85d54656-bf7f-4a28-a773-cd77db0ec658)
 Figure 2: Telltale Icons (Jenkins, 2024)
 
+### Unique Selling Points (USP): ###
 One of the selling points for my game will be replayability, as the player can have the option to rewind the game to the start and try out different dialogue options alongside a cute, wholesome pixel aesthetic to attract a casual audience who might view it as similar to Stardew.
