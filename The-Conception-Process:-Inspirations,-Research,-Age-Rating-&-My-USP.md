@@ -1,4 +1,4 @@
-### Inspirations: ### 
+### Inspirations & Age Rating: ### 
 My game is partially inspired by _Stardew Valley_ (ConcernedApe, 2016), particularly the game's dialogue system and overall aesthetic. Stardew Valley has a PEGI rating of 12. Despite no graphic violence, the game does tackle some heavy topics like depression and addiction. My game will not be covering these topics but I believe that my game would have a similar age rating as the player can be mean to the NPCs, which wouldn't be appropriate for younger players.
 
 ![image](https://github.com/user-attachments/assets/5cf32880-be68-4172-a110-b88dcd40203e)
