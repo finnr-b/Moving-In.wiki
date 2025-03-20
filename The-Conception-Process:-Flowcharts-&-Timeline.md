@@ -19,3 +19,7 @@ This Twine tree contains the dialogue I wrote for a character named Joe. Joe is 
 This Twine tree shows a character called Sherry. Sherry acts flirtatiously towards the player and presents them with a choice of potentially hanging out sometime. The player can either accept or reject her advance which will affect how she feels towards the player.
 
 If you would like to see how the Twine trees run, head back to the home page and download the "Moving-In Conversation" HTML files to your computer.
+
+I also created a gantt chart with a production timeline not including pre-production:
+
+![image](https://github.com/user-attachments/assets/95e68c0b-eb03-49d2-af8d-ae305bfba478)
